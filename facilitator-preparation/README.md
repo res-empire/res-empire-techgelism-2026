@@ -6,6 +6,7 @@ A planning hub for preparing, rehearsing and safely delivering the three-day int
 
 - [Emmanuel Racham — CEO TechGelism guide](emmanuel-ceo-track-guide.md)
 - [Ferache — Youth TechGelism guide](ferache-youth-track-guide.md)
+- [Ferache's dedicated Youth facilitator workspace](ferache-youth-facilitator/README.md)
 - [Facilitator handover checklist](facilitator-handover-checklist.md)
 - [Daily facilitator report template](daily-facilitator-report.md)
 
