@@ -1,6 +1,6 @@
 # Youth TechGelism
 
-A supervised, beginner-friendly AI and technology track for children and youths aged **12–19**. Registration: **₦1,300**. Dates: Thursday, December 17 to Saturday, December 19, 2026. Daily times and venue: **TO BE CONFIRMED**.
+A supervised, beginner-friendly AI and technology track for children and youths aged **12–19**. Registration: **₦1,500**. Dates: Thursday, December 17 to Saturday, December 19, 2026. Daily times and venue: **TO BE CONFIRMED**.
 
 ## Track outcomes
 
